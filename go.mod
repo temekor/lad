@@ -1,0 +1,10 @@
+module github.com/temekor/lad
+
+go 1.19
+
+require (
+	go.uber.org/zap v1.27.1
+	gopkg.in/natefinch/lumberjack.v2 v2.2.1
+)
+
+require go.uber.org/multierr v1.11.0 // indirect
